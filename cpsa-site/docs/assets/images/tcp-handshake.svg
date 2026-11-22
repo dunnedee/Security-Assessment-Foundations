@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">TCP three-way handshake</title>
+  <desc id="d">The client sends SYN, the server replies SYN-ACK, the client sends ACK, and the connection is established so data can flow.</desc>
+  <style>
+    .card{fill:#f7f8fb;stroke:#e2e5ec;}
+    .box{fill:#3b4a9c;}
+    .bt{fill:#ffffff;font-size:15px;font-weight:700;}
+    .title{fill:#1f2430;font-size:23px;font-weight:700;}
+    .life{fill:none;stroke:#c7cde4;stroke-width:2;stroke-dasharray:4 5;}
+    .flow{fill:none;stroke:#3b4a9c;stroke-width:2.5;}
+    .lbl{fill:#1f2430;font-size:15px;font-weight:700;}
+    .sub{fill:#5a6274;font-size:12.5px;}
+    .est{fill:#2a7d4f;font-size:14px;font-weight:700;}
+    .estline{fill:none;stroke:#8bc6a4;stroke-width:2;stroke-dasharray:2 4;}
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3b4a9c"/>
+    </marker>
+  </defs>
+
+  <rect class="card" x="2" y="2" width="756" height="436" rx="14"/>
+  <text class="title" x="30" y="40">TCP three-way handshake</text>
+
+  <!-- actors -->
+  <rect class="box" x="110" y="60" width="120" height="38" rx="9"/>
+  <text class="bt" x="170" y="84" text-anchor="middle">Client</text>
+  <rect class="box" x="530" y="60" width="120" height="38" rx="9"/>
+  <text class="bt" x="590" y="84" text-anchor="middle">Server</text>
+
+  <!-- lifelines -->
+  <line class="life" x1="170" y1="100" x2="170" y2="410"/>
+  <line class="life" x1="590" y1="100" x2="590" y2="410"/>
+
+  <!-- 1. SYN  client -> server -->
+  <text class="lbl" x="380" y="140" text-anchor="middle">1. SYN</text>
+  <text class="sub" x="380" y="157" text-anchor="middle">"let's talk"  (seq = x)</text>
+  <line class="flow" x1="172" y1="165" x2="588" y2="183" marker-end="url(#a)"/>
+
+  <!-- 2. SYN-ACK  server -> client -->
+  <text class="lbl" x="380" y="223" text-anchor="middle">2. SYN-ACK</text>
+  <text class="sub" x="380" y="240" text-anchor="middle">"sure"  (seq = y, ack = x+1)</text>
+  <line class="flow" x1="588" y1="248" x2="172" y2="266" marker-end="url(#a)"/>
+
+  <!-- 3. ACK  client -> server -->
+  <text class="lbl" x="380" y="306" text-anchor="middle">3. ACK</text>
+  <text class="sub" x="380" y="323" text-anchor="middle">"agreed"  (ack = y+1)</text>
+  <line class="flow" x1="172" y1="331" x2="588" y2="349" marker-end="url(#a)"/>
+
+  <!-- established -->
+  <line class="estline" x1="110" y1="385" x2="650" y2="385"/>
+  <text class="est" x="380" y="408" text-anchor="middle">Connection established, data can now flow</text>
+</svg>
