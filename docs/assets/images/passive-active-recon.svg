@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Passive vs active reconnaissance</title>
+  <desc id="d">Passive reconnaissance reads public sources without touching the target and cannot be detected. Active reconnaissance interacts directly with the target, is detectable, and requires authorisation.</desc>
+  <style>
+    .card{fill:#f7f8fb;stroke:#e2e5ec;}
+    .pp{fill:#ffffff;stroke:#bcd8c3;}
+    .pa{fill:#ffffff;stroke:#e3c69f;}
+    .title{fill:#1f2430;font-size:22px;font-weight:700;}
+    .hp{fill:#2a7d4f;font-size:17px;font-weight:700;}
+    .ha{fill:#b5731a;font-size:17px;font-weight:700;}
+    .sub{fill:#5a6274;font-size:12.5px;font-style:italic;}
+    .it{fill:#1f2430;font-size:13.5px;}
+    .dot{fill:#9aa2b5;}
+    .tagp{fill:#e5f4e4;stroke:#2a7d4f;}
+    .taga{fill:#f9ece7;stroke:#b5731a;}
+    .tagtp{fill:#2a7d4f;font-size:12.5px;font-weight:700;}
+    .tagta{fill:#b5731a;font-size:12.5px;font-weight:700;}
+  </style>
+
+  <rect class="card" x="2" y="2" width="816" height="416" rx="14"/>
+  <text class="title" x="30" y="38">Passive vs active reconnaissance</text>
+
+  <!-- Passive panel -->
+  <rect class="pp" x="20" y="58" width="380" height="344" rx="11"/>
+  <text class="hp" x="40" y="90">Passive</text>
+  <text class="sub" x="40" y="110">No direct contact. Reading what is already public.</text>
+  <g class="it">
+    <circle class="dot" cx="46" cy="140" r="3"/><text x="58" y="145">WHOIS and domain registration data</text>
+    <circle class="dot" cx="46" cy="170" r="3"/><text x="58" y="175">Public DNS records</text>
+    <circle class="dot" cx="46" cy="200" r="3"/><text x="58" y="205">Search engines and Google dorking</text>
+    <circle class="dot" cx="46" cy="230" r="3"/><text x="58" y="235">Certificate transparency logs</text>
+    <circle class="dot" cx="46" cy="260" r="3"/><text x="58" y="265">Breach and leak databases</text>
+    <circle class="dot" cx="46" cy="290" r="3"/><text x="58" y="295">Social media and job adverts</text>
+  </g>
+  <rect class="tagp" x="40" y="352" width="250" height="30" rx="15"/>
+  <text class="tagtp" x="165" y="372" text-anchor="middle">The target cannot tell</text>
+
+  <!-- Active panel -->
+  <rect class="pa" x="420" y="58" width="380" height="344" rx="11"/>
+  <text class="ha" x="440" y="90">Active</text>
+  <text class="sub" x="440" y="110">Direct interaction with the target's systems.</text>
+  <g class="it">
+    <circle class="dot" cx="446" cy="140" r="3"/><text x="458" y="145">Port and service scanning</text>
+    <circle class="dot" cx="446" cy="170" r="3"/><text x="458" y="175">Banner grabbing</text>
+    <circle class="dot" cx="446" cy="200" r="3"/><text x="458" y="205">DNS zone transfer attempts</text>
+    <circle class="dot" cx="446" cy="230" r="3"/><text x="458" y="235">Web crawling and content discovery</text>
+    <circle class="dot" cx="446" cy="260" r="3"/><text x="458" y="265">Service and version fingerprinting</text>
+  </g>
+  <rect class="taga" x="440" y="352" width="320" height="30" rx="15"/>
+  <text class="tagta" x="600" y="372" text-anchor="middle">Detectable. Requires authorisation</text>
+</svg>

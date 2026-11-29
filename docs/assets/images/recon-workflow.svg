@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">A reconnaissance workflow</title>
+  <desc id="d">Reconnaissance flows from passive OSINT, to DNS and subdomain discovery, to service discovery, to fingerprinting, to content discovery, ending in a documented attack surface.</desc>
+  <style>
+    .card{fill:#f7f8fb;stroke:#e2e5ec;}
+    .title{fill:#1f2430;font-size:22px;font-weight:700;}
+    .box{fill:#ffffff;stroke:#c7cde4;}
+    .last{fill:#e7ecfb;stroke:#3b4a9c;}
+    .bt{fill:#1f2430;font-size:12.5px;font-weight:600;}
+    .num{fill:#3b4a9c;font-size:12px;font-weight:700;}
+    .arrow{fill:none;stroke:#9aa2b5;stroke-width:2.5;}
+    .pass{fill:#2a7d4f;font-size:12px;font-weight:700;}
+    .act{fill:#b5731a;font-size:12px;font-weight:700;}
+  </style>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9aa2b5"/>
+    </marker>
+  </defs>
+
+  <rect class="card" x="2" y="2" width="816" height="296" rx="14"/>
+  <text class="title" x="30" y="40">A reconnaissance workflow</text>
+
+  <text class="pass" x="150" y="78" text-anchor="middle">mostly passive</text>
+  <text class="act" x="530" y="78" text-anchor="middle">active, within scope</text>
+
+  <g>
+    <line class="arrow" x1="149" y1="150" x2="154" y2="150" marker-end="url(#r)"/>
+    <line class="arrow" x1="274" y1="150" x2="279" y2="150" marker-end="url(#r)"/>
+    <line class="arrow" x1="399" y1="150" x2="404" y2="150" marker-end="url(#r)"/>
+    <line class="arrow" x1="524" y1="150" x2="529" y2="150" marker-end="url(#r)"/>
+    <line class="arrow" x1="649" y1="150" x2="654" y2="150" marker-end="url(#r)"/>
+  </g>
+
+  <rect class="box" x="30" y="100" width="118" height="100" rx="10"/>
+  <text class="num" x="46" y="124">1</text>
+  <text class="bt" x="89" y="150" text-anchor="middle"><tspan x="89">Passive</tspan><tspan x="89" dy="17">OSINT</tspan></text>
+
+  <rect class="box" x="155" y="100" width="118" height="100" rx="10"/>
+  <text class="num" x="171" y="124">2</text>
+  <text class="bt" x="214" y="150" text-anchor="middle"><tspan x="214">DNS &amp;</tspan><tspan x="214" dy="17">subdomains</tspan></text>
+
+  <rect class="box" x="280" y="100" width="118" height="100" rx="10"/>
+  <text class="num" x="296" y="124">3</text>
+  <text class="bt" x="339" y="150" text-anchor="middle"><tspan x="339">Service</tspan><tspan x="339" dy="17">discovery</tspan></text>
+
+  <rect class="box" x="405" y="100" width="118" height="100" rx="10"/>
+  <text class="num" x="421" y="124">4</text>
+  <text class="bt" x="464" y="155" text-anchor="middle">Fingerprinting</text>
+
+  <rect class="box" x="530" y="100" width="118" height="100" rx="10"/>
+  <text class="num" x="546" y="124">5</text>
+  <text class="bt" x="589" y="150" text-anchor="middle"><tspan x="589">Content</tspan><tspan x="589" dy="17">discovery</tspan></text>
+
+  <rect class="last" x="655" y="100" width="118" height="100" rx="10"/>
+  <text class="num" x="671" y="124">6</text>
+  <text class="bt" x="714" y="150" text-anchor="middle"><tspan x="714">Documented</tspan><tspan x="714" dy="17">attack surface</tspan></text>
+</svg>
